@@ -217,8 +217,10 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+downloads/*
 
-downloads/
+!downloads/.gitkeep
+
 command.txt
 cookies-new.txt
 cookies.txt
