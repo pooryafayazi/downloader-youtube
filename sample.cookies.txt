@@ -1,0 +1,3 @@
+first rename this file to cookies.txt
+later install Get cookies.txt LOCALLY extensions for chrome://extensions
+and sign in youtube and export cookies and save as  cookies.txt
