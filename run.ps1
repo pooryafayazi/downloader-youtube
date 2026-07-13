@@ -1,0 +1,1 @@
+python "$PSScriptRoot\ytdl.py" $args
