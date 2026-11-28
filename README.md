@@ -22,3 +22,19 @@ python manage.py makemigrations
 python manage.py migrate
 python manage.py runserver
 ```
+
+
+update yt-dlp version: ([default] update yt-dlp-ejs package)
+```bash
+python -m pip install -U "yt-dlp[default]"
+```
+
+check the version:
+```bash
+python -m yt_dlp --version
+```
+
+remove cache:
+```bash
+python -m yt_dlp --rm-cache-dir
+```
